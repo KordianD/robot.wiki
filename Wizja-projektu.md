@@ -1,4 +1,3 @@
-# Wizja projektu
 Celem jest stworzenie modułu sterowania robotem przez Bluetooth dla aplikacji InFun.
 ## Działanie
 * Gracz, który wygrał daną rundę zostaje przekierowany przez główną aplikację na stronę sterowania robotem.
